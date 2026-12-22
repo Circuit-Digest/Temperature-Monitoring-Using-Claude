@@ -110,21 +110,6 @@ Dashboard widgets are optional, because Claude reads the stored data directly.
 5. Start a **new chat**, click the **+** (add files) icon, open **Plugins** and make sure the CircuitDigest MCP server is switched **on**.
 6. Copy the **starter prompt** from the MCP Server page, paste it into the chat and send it. Claude goes through your devices and reports their status.
 
-**Claude Desktop**
-
-1. Open **Settings → Developer → Edit Config**.
-2. Paste the contents of [`config/claude_desktop_config.oauth.json`](config/claude_desktop_config.oauth.json) inside the `mcpServers` section.
-3. Fully quit and restart Claude Desktop, then approve the sign-in in your browser. Node.js is required (`node --version`).
-
-Prefer no browser sign-in? Use [`config/claude_desktop_config.apikey.json`](config/claude_desktop_config.apikey.json) with your API key. Treat that file like a password and never commit it.
-
-**Claude Code**
-
-```bash
-claude mcp add --transport http circuitdigest-iot https://www.circuitdigest.cloud/mcp
-```
-
-Then type `/mcp` inside Claude Code and authenticate.
 
 ### 4. Ask Claude
 
